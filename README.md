@@ -1,16 +1,19 @@
-## Hi there 👋
+# About Me
 
-<!--
-**kingstonpb/kingstonpb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Senior Technical Author specialising in clear, user-focused documentation for complex products and systems.
+I work across developer documentation, product documentation, technical content, and internal knowledge resources, helping teams turn technical complexity into information people can actually use.
 
-Here are some ideas to get you started:
+My focus is on improving usability, accelerating onboarding, reducing support overhead, and making products easier to understand and adopt.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What I do:
+
+- API and developer documentation
+- Product, platform, and user documentation
+- Docs-as-code (Markdown, Git, CI/CD workflows)
+- Information architecture and content structuring
+- Simplifying complex technical systems
+- Bridging the gap between technical teams and end users
+
+I’ve worked in fast-moving environments where clear documentation directly impacts delivery speed, customer experience, and product success.
+
+If you're building complex products and need documentation that is clear, scalable, and genuinely useful, feel free to connect with me.
